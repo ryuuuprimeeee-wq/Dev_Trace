@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTrace</title>
+    <!-- Link Css -->
+     <link rel="stylesheet" href="Assets/Style/style.css">
+</head>
+<body>
+
+    <!-- Input Container -->
+    <div class="input-container">
+
+        <h1>DevTrace</h1>
+        <h3>💫Start To Trace Your Skill Here💫</h3>
+
+        <input type="hidden" id="id">
+        <input type="text" placeholder="Skill Yang Dipelajari" id="name"><br>
+        <p>Tingkat Kemahiran</p>
+        <input type="range" min="0" max="100" value="0" oninput="document.getElementById('progVal').innerText = this.value + '%'" id="progBar">
+        <span id="progVal">0%</span><br>
+
+        <textarea id="detail" placeholder="Detail Skill Yang Dipelajari..."></textarea>
+
+        <button onclick="tambahData()" id="addData">Tambah Skill</button>
+
+        <!-- Update State Button -->
+        <div id="UpdateStateBtn">
+            <button onclick="save()">Save Edit</button>
+            <button onclick="cancel()">Cancel Edit</button>
+        </div>
+
+    </div>
+
+    <!-- Output Container -->
+    <div class="output-container" id="output">
+        
+    </div>
+
+
+    <!-- Link JavaScript -->
+    <script src="Assets/Script/script.js"></script>
+</body>
+</html>
